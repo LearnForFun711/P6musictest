@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.markdown-body {
+  @apply text-stone-800 leading-relaxed;
+}
+
+.markdown-body h1 { @apply text-3xl font-bold mb-4 font-serif; }
+.markdown-body h2 { @apply text-2xl font-bold mb-3 font-serif; }
+.markdown-body p { @apply mb-4; }
+
+/* Music Annotation Box for Missing Rhythm */
+.abcjs-annotation {
+  font-family: var(--font-sans) !important;
+  font-weight: bold !important;
+  fill: #10b981 !important; /* emerald-500 */
+}
+
+/* Custom box for "?" annotation */
+svg text.abcjs-annotation {
+  font-size: 18px;
+  transform: translateY(-5px);
+}
+
+/* Ensure the container is responsive */
+.abcjs-container {
+  width: 100% !important;
+  height: auto !important;
+}
+
+.abcjs-container svg {
+  width: 100% !important;
+  height: auto !important;
+}
